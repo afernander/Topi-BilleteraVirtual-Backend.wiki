@@ -2,10 +2,10 @@
 
 
 
-## Members
+## Miembros
 
-### Cristian Alexis Giraldo Agudelo
-### Daniel Alejandro Cifuentes Londoño
-### Miguel Fernando Ramos 
-### Alejandro Fernandez Restrepo
-### Juan Pablo Peña
+### Cristian Alexis Giraldo Agudelo / Scrum Master
+### Daniel Alejandro Cifuentes Londoño / Analista
+### Miguel Fernando Ramos /Desarrollador
+### Alejandro Fernandez Restrepo /Arquitecto de software / Desarrollador
+### Juan Pablo Peña / Tester
