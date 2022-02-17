@@ -32,5 +32,16 @@ En el apartado de bajo nivel, base de datos y estructura la plataforma se adecua
 3.DIMENSIÓN DEL SISTEMA
 <Se refiere a la descripción de tiempos esperados en el sistema, cantidad de usuarios que lo usaran, peticiones a recibir y otras dimensiones y medidas que den claridad sobre el tamaño del escenario o escenarios donde será usado el sistema>
 
-4.OTROS REQUISITOS NO FUNCIONALES <Nota: Está sección es opcional>
-<Otros requisitos que no fueron cubiertos en las secciones 2 y 3, es opcional>
+4.OTROS REQUISITOS NO FUNCIONALES
+
+-EL sistema debe de dejar al usuario el correcto uso por un tiempo continuo de almenos 15 minutos.
+-La pagina debe poder ser abierta en cualquier navegador, sea de escritorio o mobil.
+-La base de datos debe de estar normalizada y bien estructurada para ub fubcionamiento agil y rapido.
+-La pagina debe de tener constancia en todas las vistas.
+-La pagina debe de tener una UX y UI amigable y eficiente ante el usuario.
+-El software debe ser desarrollado con React, Nest.js y SQL.
+-El sistema debe ser fácil de usar.
+-El sistema debe ser responsive.
+-El programa contará con un botón ayuda el cual explicará las funciones implementadas en la app hasta esa versión.
+-En caso de errores, la aplicación debe notificar al usuario de forma clara, que datos está ingresando mal.
+-Actualizaciones periódicas de MVP.
