@@ -1,4 +1,5 @@
 1.ALCANCE
+
 Para la planificación del alcance del proyecto debemos tener en cuenta los siguientes factores.
 
 
