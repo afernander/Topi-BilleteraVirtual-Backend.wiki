@@ -9,9 +9,6 @@
 - Todos los archivos y clases deben de ser nombrados segun las reglas de convencion.
 - Todos los commits seran revisados antes de hacer merge con la master.
 
-## Views Rules
-
-
 ## Models Rules
 
 
@@ -23,24 +20,26 @@
 
 ## Standards
 
+En el nombre de las clases, archvivos y metodos se debe nombrar las palabras separadas por mayúsculas
 
 ## Conventions
 # A
-For the names of the methods: When an object has a main relationship with several 'things', such as objects, parameters, etc ... these names are used:
-- set()
-- has()
-- all()
-- get()
-- replace()
-- remove()
-- clear()
-- isEmpty()
-- add()
-- register()
-- count()
-- keys()
+Para los nombres de los metodos: Cuando un objeto tiene una relacion con 'algo', como objeros, parametros, etc.
+ se deben usar estos nombres.
+* set()
+* has()
+* all()
+* get()
+* replace()
+* remove()
+* clear()
+* isEmpty()
+* add()
+* register()
+* count()
+* keys()
 
 # B
 
-- Use single quotes regularly and double quotes when you want to expand a variable.
+
 
