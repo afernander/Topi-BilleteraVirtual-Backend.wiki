@@ -11,49 +11,51 @@
 
 ##React
 
--Al abrir {, utilice siempre una nueva línea para el código.
--En un bucle el parámetro (HTML) pasado debe terminar con una coma al final.
--Sólo incluya un componente React por archivo.
--Utilice siempre la sintaxis JSX.
--Inserte siempre un espacio después de abrir y antes de cerrar las llaves de la expresión jsx.
+* Al abrir {, utilice siempre una nueva línea para el código.
+* En un bucle el parámetro (HTML) pasado debe terminar con una coma al final.
+* Sólo incluya un componente React por archivo.
+* Utilice siempre la sintaxis JSX.
+* Inserte siempre un espacio después de abrir y antes de cerrar las llaves de la expresión jsx.
 
 
 ##NEST.JS
 
--Mantenga siempre un espacio antes y después (excepto si provoca un espacio final): 
- { y }.
- Atribución.
- Operadores condicionales.
--Utilice siempre ; excepto en condiciones, bucles y funciones.
--Los objetos cortos pueden ser declarados en una sola línea, en este caso no utilice la coma final.
--Si el objeto tiene demasiadas propiedades, utilice varias líneas, siempre con una coma al final.
--Las cadenas deben usar '.
--Las excepciones son las cadenas de las plantillas y el HTML en React (que deben ser ")
+* Mantenga siempre un espacio antes y después (excepto si provoca un espacio final): 
+*  { y }.
+*  Atribución.
+*  Operadores condicionales.
+* Utilice siempre ; excepto en condiciones, bucles y funciones.
+* Los objetos cortos pueden ser declarados en una sola línea, en este caso no utilice la coma final.
+* Si el objeto tiene demasiadas propiedades, utilice varias líneas, siempre con una coma al final.
+* Las cadenas deben usar '.
+* Las excepciones son las cadenas de las plantillas y el HTML en React (que deben ser ")
 
 ##Condicionales
+
 IF
--Los paréntesis y la nueva línea son siempre necesarios.
--Cuando hay demasiadas condiciones hay que dejar claro el significado de la condición compuesta. Si se va a utilizar en múltiples lugares extraiga a una función y utilice if (canContinue())
--Cuando se rompa la condición en varias líneas, mantenga siempre el operador al principio de la línea.
--if / else if / else siempre se usaran en una linea nueva.
+* Los paréntesis y la nueva línea son siempre necesarios.
+* Cuando hay demasiadas condiciones hay que dejar claro el significado de la condición compuesta. Si se va a utilizar en múltiples lugares extraiga a una función y utilice if (canContinue())
+* Cuando se rompa la condición en varias líneas, mantenga siempre el operador al principio de la línea.
+* if / else if / else siempre se usaran en una linea nueva.
 
 LOOPS
--Siempre dejar un espacio despues de una declaracion de un loop.
+
+* Siempre dejar un espacio despues de una declaracion de un loop.
 
 ##Functions
--El nombre de la función y () deben ir juntos.
--Añadir un espacio después del cierre ().
--Añadir un espacio después de la coma en los argumentos.
--Abrir paréntesis en la misma línea.
--Las funciones anónimas deben tener un espacio entre la función y (.
--No hay punto y coma después del bloque de la función.
--Las funciones de flecha deben utilizar siempre (), incluso para un solo parámetro.
--Añadir un punto y coma después del bloque de código.
+* El nombre de la función y () deben ir juntos.
+* Añadir un espacio después del cierre ().
+* Añadir un espacio después de la coma en los argumentos.
+* Abrir paréntesis en la misma línea.
+* Las funciones anónimas deben tener un espacio entre la función y (.
+* No hay punto y coma después del bloque de la función.
+* Las funciones de flecha deben utilizar siempre (), incluso para un solo parámetro.
+* Añadir un punto y coma después del bloque de código.
 
 ## Standards
 
--En el nombre de las clases, archvivos y metodos se debe nombrar las palabras separadas por mayúsculas usando la notacion de uppercamel case. Ejemplo "autController"
--Solo se importaran las librerias necesarias para la el archivo dentro de si mismo.
+* En el nombre de las clases, archvivos y metodos se debe nombrar las palabras separadas por mayúsculas usando la notacion de uppercamel case. Ejemplo "autController"
+* Solo se importaran las librerias necesarias para la el archivo dentro de si mismo.
 
 
 ## Conventions
