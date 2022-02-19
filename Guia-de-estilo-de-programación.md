@@ -9,26 +9,6 @@
 - Todos los archivos y clases deben de ser nombrados según las reglas de convención.
 - Los commits contendrán una breve descripción de la función agregada o corregida.
 
-##React
-
-* Al abrir {, utilice siempre una nueva línea para el código.
-* En un bucle el parámetro (HTML) pasado debe terminar con una coma al final.
-* Sólo incluya un componente React por archivo.
-* Utilice siempre la sintaxis JSX.
-* Inserte siempre un espacio después de abrir y antes de cerrar las llaves de la expresión jsx.
-
-
-##NEST.JS
-
-* Mantenga siempre un espacio antes y después (excepto si provoca un espacio final): 
-*  { y }.
-*  Atribución.
-*  Operadores condicionales.
-* Utilice siempre ; excepto en condiciones, bucles y funciones.
-* Los objetos cortos pueden ser declarados en una sola línea, en este caso no utilice la coma final.
-* Si el objeto tiene demasiadas propiedades, utilice varias líneas, siempre con una coma al final.
-* Las cadenas deben usar '.
-* Las excepciones son las cadenas de las plantillas y el HTML en React (que deben ser ")
 
 ##Condicionales
 
