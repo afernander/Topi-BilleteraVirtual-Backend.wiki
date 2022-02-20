@@ -1,4 +1,6 @@
-1.ALCANCE
+# Entregable
+
+## 1.ALCANCE
 
 Para la planificación del alcance del proyecto debemos tener en cuenta los siguientes factores.
 
@@ -25,7 +27,7 @@ En el apartado de bajo nivel, base de datos y estructura la plataforma se adecua
 
 
 
-2.DESCRIPCIÓN DE COMPONENTES
+## 2.DESCRIPCIÓN DE COMPONENTES
 
 * **Página web**: interfaz donde se encontrarán las diferentes opciones disponibles para los usuarios relacionadas con la billetera universitaria.
 Control parental: interfaz especial en la cual los padres de los estudiantes podrán estar al tanto de las transacciones que se hacen en las cuentas de sus respectivos hijos.
@@ -38,7 +40,7 @@ Control parental: interfaz especial en la cual los padres de los estudiantes pod
 * **Historial**: componente que controlará todo el historial de las transacciones hechas por el usuario, bien sea por pagos o por recargas que haya realizado.
 * **Base de datos**: componente fundamental encargado de gestionar toda la información del sistema, ya sea para guardar datos nuevos, eliminarlos, actualizarlos o leerlos.
 
-3.DIMENSIÓN DEL SISTEMA
+## 3.DIMENSIÓN DEL SISTEMA
 
 * **Despliegue**: Inicialmente en Antioquia
 * **Cantidad de usuarios que lo usarán inicialmente**:1500 personas
@@ -50,7 +52,7 @@ aproximadamente
 * **Cantidad de peticiones**: Menos de 50 por segundo
 
 
-4.OTROS REQUISITOS NO FUNCIONALES
+## 4.OTROS REQUISITOS NO FUNCIONALES
 
 * EL sistema debe de dejar al usuario el correcto uso por un tiempo continuo de al menos 15 minutos.
 * La página debe poder ser abierta en cualquier navegador, sea de escritorio o mobil.
@@ -64,4 +66,14 @@ aproximadamente
 * En caso de errores, la aplicación debe notificar al usuario de forma clara, que datos está ingresando mal.
 * Actualizaciones periódicas de MVP.
 
+## 5.DIAGRAMA DE CLASES
 
+![P2 drawio](https://user-images.githubusercontent.com/45807912/154830086-1263854c-888b-44bb-800c-4f4233c1d39d.png)
+
+## 6.DIAGRAMA DE COMPONENTES DEL SISTEMA
+
+![WhatsApp Image 2022-02-18 at 4 33 12 PM](https://user-images.githubusercontent.com/45807912/154830128-75e97ca4-c971-4538-b151-166f5bee3e01.jpeg)
+
+## Enlace del documento de arquitectura
+
+**https://docs.google.com/document/d/1q6iBaW7IVJdWWTXKT0VBhomnCHJ3byV1r9fPe53g86Y/edit?usp=sharing**
