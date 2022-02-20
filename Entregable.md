@@ -3,9 +3,8 @@
 Para la planificación del alcance del proyecto debemos tener en cuenta los siguientes factores.
 
 
+![WhatsApp Image 2022-02-18 at 7 55 54 PM](https://user-images.githubusercontent.com/45807912/154829797-6cd78adc-09fa-437d-bab6-7baaa82c84a7.jpeg)
 
-
-	
 
 A partir de esto se podrá determinar cual será el punto de progreso hasta el cual se llegará y para esto se creará un MVP que cumpla con lo siguiente:
 
@@ -64,3 +63,5 @@ aproximadamente
 * El programa contará con un botón ayuda el cual explicará las funciones implementadas en la app hasta esa versión.
 * En caso de errores, la aplicación debe notificar al usuario de forma clara, que datos está ingresando mal.
 * Actualizaciones periódicas de MVP.
+
+
