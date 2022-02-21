@@ -10,7 +10,7 @@
 - Los commits contendrán una breve descripción de la función agregada o corregida.
 
 
-##Condicionales
+## Condicionales
 
 IF
 * Los paréntesis y la nueva línea son siempre necesarios.
