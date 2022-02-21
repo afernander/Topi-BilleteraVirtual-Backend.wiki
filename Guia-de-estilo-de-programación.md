@@ -22,7 +22,7 @@ LOOPS
 
 * Siempre dejar un espacio despues de una declaracion de un loop.
 
-##Functions
+## Functions
 * El nombre de la función y () deben ir juntos.
 * Añadir un espacio después del cierre ().
 * Añadir un espacio después de la coma en los argumentos.
