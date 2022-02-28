@@ -17,4 +17,4 @@ Luego, serán probadas en distintos navegadores como Firefox, Microsoft Edge, en
 
 ## Documento de plan de pruebas
 
-**https://docs.google.com/document/d/1hFA9yKkl1MuN1Au728QOUIV4-r83GIQ_/edit?usp=sharing&ouid=109989015611680440925&rtpof=true&sd=true**
+**https://docs.google.com/document/d/1hFA9yKkl1MuN1Au728QOUIV4-r83GIQ_/edit#**
